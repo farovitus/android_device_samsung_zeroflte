@@ -29,6 +29,10 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
 	android.hardware.ir-service.lineage
+
+# The sensor hub firmware takes carriers from 16 to 60 kHz (stock HAL range).
+PRODUCT_VENDOR_PROPERTIES += \
+	vendor.ir.carrier_freqs=16000,60000
 endif
 
 # Thermal config
